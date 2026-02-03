@@ -1,0 +1,6 @@
+streamlit
+spacy
+nltk
+pdfplumber
+python-docx
+reportlab

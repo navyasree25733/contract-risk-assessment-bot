@@ -1,0 +1,8 @@
+{
+  "Termination": ["terminate", "termination", "cancel agreement"],
+  "Penalty": ["penalty", "fine", "liquidated damages"],
+  "Confidentiality": ["confidential", "non-disclosure"],
+  "Indemnity": ["indemnify", "hold harmless"],
+  "Arbitration": ["arbitration", "dispute resolution"],
+  "IP": ["intellectual property", "ownership", "rights"]
+}

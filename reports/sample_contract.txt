@@ -1,0 +1,26 @@
+SERVICE AGREEMENT
+
+This Service Agreement is made on 10 January 2025 between ABC Technologies Pvt Ltd and XYZ Solutions.
+
+1. Confidentiality
+Both parties agree that all confidential information shared during the term of this agreement shall remain strictly confidential. Any breach of confidentiality may result in legal action.
+
+2. Termination
+ABC Technologies Pvt Ltd reserves the right to terminate this agreement at any time without prior notice if XYZ Solutions fails to meet performance standards.
+
+3. Penalty
+In case of delay in project delivery, XYZ Solutions shall be liable to pay a penalty of INR 50,000 per week.
+
+4. Indemnity
+XYZ Solutions agrees to indemnify and hold harmless ABC Technologies Pvt Ltd from any claims, losses, or damages arising from breach of contract.
+
+5. Intellectual Property Rights
+All intellectual property created during the course of this agreement shall be the sole property of ABC Technologies Pvt Ltd.
+
+6. Arbitration
+Any dispute arising out of this agreement shall be resolved through arbitration under the laws of India. The place of arbitration shall be Bangalore.
+
+7. Governing Law
+This agreement shall be governed and construed in accordance with the laws of India.
+
+IN WITNESS WHEREOF, the parties have executed this agreement on the date first written above.
